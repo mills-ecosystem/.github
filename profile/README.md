@@ -16,19 +16,16 @@ Mills reúne frameworks e bibliotecas para desenvolver aplicações em Moi. Cada
 
 Os drivers implementam os contratos de banco da biblioteca padrão de Moi. Para começar com dados locais, use o exemplo SQLite do SqlMl. Consulte os limites de protocolo e autenticação em cada repositório antes de escolher o driver.
 
-## Aplicações e HTTP
+## Aplicações e segurança
 
-| Projeto | Função |
+| Pacote | Função |
 | --- | --- |
-| [Mills Lifecycle](https://github.com/mills-ecosystem/mills-lifecycle) | Inicialização ordenada, reversão e encerramento |
-| [Mills DI](https://github.com/mills-ecosystem/mills-di) | Provedores tipados por aplicação, escopo ou resolução |
-| [Mills HTTP](https://github.com/mills-ecosystem/mills-http) | Roteamento, requisições e respostas em memória |
-| [Mills Headers](https://github.com/mills-ecosystem/mills-headers) | Campos HTTP indexados com múltiplos valores |
-| [Mills Cookies](https://github.com/mills-ecosystem/mills-cookies) | Leitura, emissão e expiração de cookies |
-| [Mills HTTP Errors](https://github.com/mills-ecosystem/mills-http-errors) | Falhas tipadas e respostas JSON de erro |
-| [Mills JWT](https://github.com/mills-ecosystem/mills-jwt) | Perfil experimental de assinatura e validação HS256 |
+| [mills.core](https://github.com/mills-ecosystem/mills-core) | Ciclo de vida, DI tipada e liberação de serviços |
+| [mills.web](https://github.com/mills-ecosystem/mills-web) | Roteamento HTTP, requests, responses, headers, cookies e erros |
+| [mills.security.web](https://github.com/mills-ecosystem/mills-security-web) | Autenticação de rotas, autorização por escopo e verificação de origem |
+| [mills.jwt](https://github.com/mills-ecosystem/mills-jwt) | Perfil experimental de JWT HS256 |
 
-Cada pacote pode ser compilado separadamente. O [exemplo de sessão](https://github.com/mills-ecosystem/mills-http/blob/master/example/Session.moi) mostra como combinar HTTP, cookies, erros e JWT.
+Core, Web e Security Web usam o Logger da biblioteca padrão da Moi. Core e Web funcionam de forma independente. [O exemplo protegido](https://github.com/mills-ecosystem/mills-security-web/blob/master/tests/Contracts.moi) combina Security Web, Web e JWT.
 
 ## Próximas áreas
 
